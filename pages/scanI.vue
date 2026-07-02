@@ -1,0 +1,5 @@
+<template>
+    <Headermenu />
+
+    <ScanIrispage />
+</template>
